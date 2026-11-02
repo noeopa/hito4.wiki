@@ -1,1 +1,2 @@
-Welcome to the hito4 wiki!
+| S-10 | Listar versiones de una propuesta | GET | `/api/propuestas/:id/versiones` | HU-03 | Documentado |
+| S-11 | Consultar detalle de una versión de propuesta y sus anotaciones | GET | `/api/version-propuesta/:id` | HU-03 | Documentado |
