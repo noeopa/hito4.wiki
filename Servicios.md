@@ -8,5 +8,5 @@
 | **S-06** Consultar detalle de una propuesta | HU-04 | #8 | `feature/HU-04-aprobar-propuesta` | !17 | Implementado |
 | **S-07** Aprobar propuesta | HU-04 | #8 | `feature/HU-04-aprobar-propuesta` | !17 | Implementado |
 | **S-08** Registrar nueva versión del Trabajo de Título | HU-11 | #11 | `feature/HU-11-registrar-nueva-version` | !18 | Implementado |
-| **S-10** | Listar versiones de una propuesta | GET | `/api/propuestas/:id/versiones` | HU-03 | Documentado |
-| **S-11** | Consultar detalle de una versión de propuesta y sus anotaciones | GET | `/api/version-propuesta/:id` | HU-03 | Documentado |
+| **S-10** Listar versiones de una propuesta | HU-03 | GET | `/api/propuestas/:id/versiones` | - | Documentado |
+| **S-11**Consultar detalle de una versión de propuesta y sus anotaciones | HU-03 | GET | `/api/version-propuesta/:id` | - | Documentado |
